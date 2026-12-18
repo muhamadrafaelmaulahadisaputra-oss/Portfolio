@@ -1,0 +1,228 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+} 
+
+body {
+    background: linear-gradient(
+        135deg,
+        #123b59
+    );
+
+    color: #ffffff;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    background-color: #0b2942;
+    padding: 20px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+.hero  {
+    min-height: 75vh;
+    display: flexbox;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 30px;
+}
+.about-card {
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ background-color: #0b2942(25, 58, 134, 0.75);
+ backdrop-filter: blur(10px);
+}
+.about-image img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+.about-text p {
+ color: #ffffff;
+ font-size: 15px;
+ margin-bottom: 14px;
+ line-height: 1.7;
+}
+.about-text p:last-child {
+ margin-bottom: 0;
+}
+.skills-grid {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 32px 28px;
+ text-align: left;
+}
+.skill-item {
+ padding: 8px 4px;
+ transition: transform 0.25s ease;
+}
+.skill-item:hover {
+ transform: translateY(-4px); 
+}
+.skill-item img {
+ width: 52px;
+ height: 52px;
+ margin-bottom: 14px;
+ border-radius: 12px;
+}
+.skill-item p {
+ color: #ffffff;
+ font-size: 14px;
+ line-height: 1.6;
+}
+.skills-grid {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.skills-grid > * {
+    width: 200px;
+}
+#certificates .cert-grid {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#certificates .cert-card {
+    width: 170px;
+    min-width: 0;
+    flex: 1;
+}
+
+#certificates .cert-card img {
+    width: 100%;
+    height: 110px;
+    object-fit: contain;
+}
+.cert-grid {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.cert-grid {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cert-card {
+    width: 170px;
+    padding: 8px;
+}
+#skills {
+    margin-bottom: 20px;
+}
+
+#certificates {
+    margin-top: 0;
+}
+.skill-item:hover {
+ transform: translateY(-4px);
+}
+#contact {
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.contact-card {
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.contact-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-card label {
+    color: white;
+    font-size: 14px;
+}
+
+.contact-card input,
+.contact-card textarea {
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    font-family: Arial;
+}
+
+.contact-card textarea {
+    resize: vertical;
+}
+
+.contact-card button {
+    padding: 12px;
+    background: #2675a5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-card button:hover {
+    background: #195879;
+}
+
+.mockup {
+    width: 100%;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.mockup img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.mockup img:hover {
+    transform: scale(1.03);
+}
